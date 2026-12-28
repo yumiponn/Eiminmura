@@ -148,62 +148,6 @@
 		},
 		{
 			"Main" : {
-				"Hash" : "cedc72562c1a8ec94fafe1dce51c4ad5",
-				"Address" : "qzhV6c_Main.png",
-				"ExIsFront" : False
-			},
-			"Climb" : {
-				"Hash" : "c8b3d2fc5409b34792c2f830f51dad52",
-				"Address" : "qzhV6c_Climb.png",
-				"ExIsFront" : False
-			},
-			"ClimbDown" : {
-				"Hash" : "c8b3d2fc5409b34792c2f830f51dad52",
-				"Address" : "qzhV6c_ClimbDown.png",
-				"ExIsFront" : False
-			},
-			"Bounce" : False,
-			"Adaptive" : False,
-			"HideHands" : False,
-			"IsSkinny" : False,
-			"SeekerCostume" : True,
-			"FPS" : 1,
-			"Name" : "いりむ",
-			"Author" : "弓ぽん",
-			"Package" : "Eimin-hat",
-			"IsUnlockable" : False,
-			"IsLocalizable" : True
-		},
-		{
-			"Main" : {
-				"Hash" : "9dac92d3d58f96e4c599db2fb79c3b67",
-				"Address" : "GZqow96q_Main.png",
-				"ExIsFront" : False
-			},
-			"Climb" : {
-				"Hash" : "3da87e75866cf0c0734df2e7050f84a9",
-				"Address" : "GZqow96q_Climb.png",
-				"ExIsFront" : False
-			},
-			"ClimbDown" : {
-				"Hash" : "3da87e75866cf0c0734df2e7050f84a9",
-				"Address" : "GZqow96q_ClimbDown.png",
-				"ExIsFront" : False
-			},
-			"Bounce" : False,
-			"Adaptive" : False,
-			"HideHands" : False,
-			"IsSkinny" : False,
-			"SeekerCostume" : True,
-			"FPS" : 1,
-			"Name" : "ねむいひと",
-			"Author" : "弓ぽん",
-			"Package" : "Eimin-hat",
-			"IsUnlockable" : False,
-			"IsLocalizable" : True
-		},
-		{
-			"Main" : {
 				"Hash" : "71a89b7b7481d8477e6e1f626956ac53",
 				"Address" : "UJtZkAw_Main.png",
 				"ExIsFront" : False
